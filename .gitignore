@@ -1,0 +1,12 @@
+*.json
+*.jsonl
+*.db
+*.sqlite*
+*.zip
+.env*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+data/
+output/
+.DS_Store

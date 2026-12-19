@@ -1,0 +1,6 @@
+measure,low_converted,low_total,high_converted,high_total,gap_pp,lower_pp,upper_pp
+ads_per_100_songs,53,66,34,65,28.0,11.9,42.3
+ads_per_session,55,65,34,65,32.3,16.5,46.0
+ad_count,48,65,42,65,9.2,-6.6,24.4
+first_20_songs,40,58,33,58,12.1,-5.4,28.6
+first_24_hours,37,56,35,56,3.6,-13.8,20.7
